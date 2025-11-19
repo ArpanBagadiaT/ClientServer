@@ -15,12 +15,12 @@ export default function ServerSidePage({ users }) {
         }
       </ul>
     </>
-  );
+  )
 }
 
 export async function getServerSideProps() {
   const res = await fetch("https://jsonplaceholder.typicode.com/users");
-  const users = await res.json();
+  const users = await res.json()
 
   return {
     props: { users },
